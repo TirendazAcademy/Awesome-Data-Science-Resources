@@ -72,6 +72,7 @@ If you like this repo, give us a ⭐
 - [PyCaret](https://github.com/pycaret/pycaret) 
 - [FeatureSelectionGA](https://github.com/kaushalshetty/FeatureSelectionGA) 
 - [Elicit](https://elicit.org/)
+- [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code/Cursor extension and zero-upload browser tools for Apache Parquet, SQLite (>250 MB), Excel (.xlsx), CSV/JSONL inspection, and primary-key visual diff
 
 ### Useful Repos
 
