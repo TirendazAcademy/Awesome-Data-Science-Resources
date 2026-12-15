@@ -88,6 +88,7 @@ If you like this repo, give us a ⭐
 
 - [A dataset with political datasets](https://github.com/erikgahner/PolData)
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Open API with no key: [api.datacircle.dev/v1](https://api.datacircle.dev/v1)
+- [Health Vietnam Open Health Dataset & APIs](https://github.com/healthvietnam/healthvietnam.com) - CC BY 4.0 15-language medical and nutrition reference directory (28 specialties, 961 A–Z topics, [Zenodo DOI](https://doi.org/10.5281/zenodo.25181432)) with no-key OpenAPI 3.1 JSON endpoints ([/api/search.json](https://healthvietnam.com/api/search.json?q=diabetes), `/api/graph.json`), 41 browser-private clinical calculators, 5 `SKILL.md` skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`).
 
 ###  Articles You Need to Read
 
