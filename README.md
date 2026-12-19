@@ -72,6 +72,7 @@ If you like this repo, give us a ⭐
 - [PyCaret](https://github.com/pycaret/pycaret) 
 - [FeatureSelectionGA](https://github.com/kaushalshetty/FeatureSelectionGA) 
 - [Elicit](https://elicit.org/)
+- [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code/Cursor extension and zero-upload browser tools for Apache Parquet, SQLite (>250 MB), Excel (.xlsx), CSV/JSONL inspection, and primary-key visual diff
 - [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Open-source multi-market quantitative equity screener with zero-snooping Walk-Forward pattern replay, 14-tool read-only STDIO MCP server, and public T+5/10/20 ledger.
 
 ### Useful Repos
