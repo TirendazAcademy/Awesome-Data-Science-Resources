@@ -93,6 +93,7 @@ If you like this repo, give us a ⭐
 - [Health Vietnam Open Health Dataset & APIs](https://github.com/healthvietnam/healthvietnam.com) - CC BY 4.0 15-language medical and nutrition reference directory (28 specialties, 961 A–Z topics, [Zenodo DOI](https://doi.org/10.5281/zenodo.25181432)) with no-key OpenAPI 3.1 JSON endpoints ([/api/search.json](https://healthvietnam.com/api/search.json?q=diabetes), `/api/graph.json`), 41 browser-private clinical calculators, 5 `SKILL.md` skills, and zero-auth Remote MCP (`https://healthvietnam.com/mcp`).
 - [Scigantic](https://scigantic.com/) - Catalog of 8,000+ public scientific datasets that open in a hosted Jupyter notebook with the files mounted read-only. The free plan covers a shared CPU notebook; larger machines are paid.
 - [AI Tool Pricing 2026](https://github.com/AZERIA-IT/ai-tool-pricing-2026) - Plans and list prices of 51 AI creative tools (video, image, voice, music and more) in CSV and JSON: 182 priced plan rows, each with the vendor pricing page it was copied from and the date it was checked (2026-11-22). CC BY 4.0.
+- [Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data) - Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0), with Python (`geopandas`), R (`sf`), and Leaflet loading examples. CC BY 4.0.
 
 ###  Articles You Need to Read
 
