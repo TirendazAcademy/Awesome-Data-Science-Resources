@@ -73,6 +73,7 @@ If you like this repo, give us a ⭐
 - [FeatureSelectionGA](https://github.com/kaushalshetty/FeatureSelectionGA) 
 - [Elicit](https://elicit.org/)
 - [RowSlate](https://lukaslabs.top/rowslate) - Local-first VS Code/Cursor extension and zero-upload browser tools for Apache Parquet, SQLite (>250 MB), Excel (.xlsx), CSV/JSONL inspection, and primary-key visual diff
+- [AlphaSift](https://github.com/ZhuLinsen/alphasift) - Open-source multi-market quantitative equity screener with zero-snooping Walk-Forward pattern replay, 14-tool read-only STDIO MCP server, and public T+5/10/20 ledger.
 
 ### Useful Repos
 
@@ -89,6 +90,8 @@ If you like this repo, give us a ⭐
 
 - [A dataset with political datasets](https://github.com/erikgahner/PolData)
 - [Datacircle](https://datacircle.dev) - Find the best GTM APIs. Open API with no key: [api.datacircle.dev/v1](https://api.datacircle.dev/v1)
+- [Scigantic](https://scigantic.com/) - Catalog of 8,000+ public scientific datasets that open in a hosted Jupyter notebook with the files mounted read-only. The free plan covers a shared CPU notebook; larger machines are paid.
+- [AI Tool Pricing 2026](https://github.com/AZERIA-IT/ai-tool-pricing-2026) - Plans and list prices of 51 AI creative tools (video, image, voice, music and more) in CSV and JSON: 182 priced plan rows, each with the vendor pricing page it was copied from and the date it was checked (2026-11-22). CC BY 4.0.
 
 ###  Articles You Need to Read
 
@@ -301,6 +304,7 @@ If you like this repo, give us a ⭐
 - [Learning SQL book](http://www.r-5.org/files/books/computers/languages/sql/mysql/Alan_Beaulieu-Learning_SQL-EN.pdf) 
 - [Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql/sql-basics/v/welcome-to-sql) 
 - [SQL Traps](https://github.com/christianvadillo/sql-traps)
+- [The Work Gym SQL practice](https://theworkgym.com/sql/)
 
 ### Projects
 
