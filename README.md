@@ -307,6 +307,8 @@ If you like this repo, give us a ⭐
 - [Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql/sql-basics/v/welcome-to-sql) 
 - [SQL Traps](https://github.com/christianvadillo/sql-traps)
 - [The Work Gym SQL practice](https://theworkgym.com/sql/)
+- [Data Analytics & SQLite Practice Lab](https://github.com/deskkitindia-arch/data-analytics-sql-dsa-kit-2027) — Open-source browser-based SQLite 3 practice lab (sql.js), A/B SRM simulator, and Google Colab case-study notebooks (MIT).
+
 
 ### Projects
 
