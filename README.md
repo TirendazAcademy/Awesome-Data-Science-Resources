@@ -196,6 +196,7 @@ If you like this repo, give us a ⭐
 - [Practical Deep Learning](https://course.fast.ai/)
 - [Deep Learning Fundamentals](https://lightning.ai/pages/courses/deep-learning-fundamentals/)
 - [Neuromatch deep learning course](https://deeplearning.neuromatch.io/tutorials/intro.html)
+- [Transformer architectures from BERT to diffusion](https://modelsofmind.com/teaching/transformer-architectures/)
 
 ### Frameworks
 
