@@ -94,6 +94,7 @@ If you like this repo, give us a ⭐
 - [Scigantic](https://scigantic.com/) - Catalog of 8,000+ public scientific datasets that open in a hosted Jupyter notebook with the files mounted read-only. The free plan covers a shared CPU notebook; larger machines are paid.
 - [AI Tool Pricing 2026](https://github.com/AZERIA-IT/ai-tool-pricing-2026) - Plans and list prices of 51 AI creative tools (video, image, voice, music and more) in CSV and JSON: 182 priced plan rows, each with the vendor pricing page it was copied from and the date it was checked (2026-11-22). CC BY 4.0.
 - [Japan Tea-Growing Regions Geo Data](https://github.com/carrabre/japan-tea-regions-geo-data) - Verified RFC 7946 GeoJSON, CSV, JSON, and 14-row seasonal harvest calendar covering Japan's 19 tea-growing prefectures compiled from MAFF Crop Statistics (Japan PDL 1.0), with Python (`geopandas`), R (`sf`), and Leaflet loading examples. CC BY 4.0.
+- [Global De Minimis & Tariff Dataset (2026–2028)](https://github.com/folkkey/global-de-minimis-tariff-dataset-2027) - Open statutory reference dataset covering 32 destination markets (US, EU-27, UK, Japan, Canada, Australia) and a 50-SKU cross-border margin shock index: US Section 321 repeal + FY2027 CBP MPF, EU €3/HS flat duty + €2 Union Handling Fee, and Japan 60% personal-import rules. CSV, JSON, and Frictionless `datapackage.json`, CC BY 4.0, no account or API key required. Interactive explorer: [dutymeter.com/de-minimis-thresholds-2026](https://dutymeter.com/de-minimis-thresholds-2026/).
 
 ###  Articles You Need to Read
 
