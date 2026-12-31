@@ -307,6 +307,7 @@ If you like this repo, give us a ⭐
 - [Khan Academy](https://www.khanacademy.org/computing/computer-programming/sql/sql-basics/v/welcome-to-sql) 
 - [SQL Traps](https://github.com/christianvadillo/sql-traps)
 - [The Work Gym SQL practice](https://theworkgym.com/sql/)
+- [DeskCheatSheet SQL & Regex Cheat Sheets](https://deskcheatsheet.com/sql-regex/) - Free copy-ready SQL query and regex pattern cheat sheets with syntax tables, worked examples, and debugging tips; no sign-up.
 
 ### Projects
 
